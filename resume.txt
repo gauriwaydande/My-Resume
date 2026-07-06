@@ -1,0 +1,119 @@
+%-------------------------
+% Resume in Latex
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{{#1 \vspace{-2pt}}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-6pt}
+}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Gauri Waydande} \\ \vspace{4pt}
+    \textbf{\Large \scshape Cloud Computing} \\ \vspace{4pt}
+    \small +91-7498083286 ~
+    \href{mailto:gauriwaidande33@gmail.com}{\underline{gauriwaidande33@gmail.com}} ~
+    \href{https://www.linkedin.com/in/gauriwaydande}{\underline{linkedin.com/in/gauriwaydande}}
+\end{center}
+
+
+%-----------SUMMARY-----------
+\section{Summary}
+Graduate in BCA currently pursuing Cloud Computing to build expertise in cloud technologies and modern application deployment. A quick learner with strong technical and analytical skills, seeking opportunities in software development and cloud computing.
+
+%-----------SKILLS-----------
+\section{Skills}
+\textbf{Programming \& Querying:} HTML, CSS, JavaScript, PHP, MySQL \\
+\textbf{Analytical Abilities:} Quick Learning, Problem Solving, Strong Communication Skills
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+      {\textbf{D Attendance} $|$ \emph{HTML, CSS}}{}
+      \resumeItemListStart
+        \resumeItem{Designed pages for student registration, attendance tracking, and attendance reports.}
+        \resumeItem{Built the system specifically to track attendance on a subject-wise basis.}
+      \resumeItemListEnd
+  \resumeProjectHeading
+      {\textbf{Calorify} $|$ \emph{HTML, CSS, JavaScript}}{}
+      \resumeItemListStart
+        \resumeItem{Developed and designed user-friendly web pages for a gym management system.}
+        \resumeItem{Created responsive interfaces using HTML, CSS, and JavaScript.}
+        \resumeItem{Implemented features for member registration, membership management, and workout tracking.}
+        \resumeItem{Added functionality to help users plan a suitable diet or exercise routine.}
+      \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {BBA (CA)}{Graduated: 2025--26}
+    {C.T. Bora College, Shirur}{SGPA: 8.2 / 10}
+  \resumeSubheading
+    {HSC}{2022--23}
+    {Shree Mhaganpati Junior College, Ranjangaon}{Percentage: 76.50\%}
+  \resumeSubheading
+    {SSC}{2020--21}
+    {Ekata Vidyalay, Karanjavne}{Percentage: 83.00\%}
+\resumeSubHeadingListEnd
+
+\end{document}
